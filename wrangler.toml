@@ -10,4 +10,4 @@ compatibility_date = "2024-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "google-mcp-db"
-database_id = "78c7f9b9-35be-459b-9897-a44720b720e1"
+database_id = "ef8f9789-7b22-465f-b8c4-1924f8630755"
